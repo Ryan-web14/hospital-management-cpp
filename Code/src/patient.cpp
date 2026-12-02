@@ -206,5 +206,3 @@ bool Patient::operator ==(std::shared_ptr<Patient> patient) const
 }
 
 
-
-

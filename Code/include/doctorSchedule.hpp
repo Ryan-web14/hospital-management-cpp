@@ -41,7 +41,4 @@ std::vector<std::shared_ptr<DoctorAppointment>> _appointmentList ;
 };
 
 
-
-
-
 #endif 

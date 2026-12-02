@@ -14,8 +14,6 @@
 #include "numberGenerator.hpp"
 
 
-
-
 class Doctor
 {
 public:

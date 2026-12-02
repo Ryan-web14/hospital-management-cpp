@@ -34,17 +34,9 @@ Ownership is expressed with `std::shared_ptr` throughout, and entities are store
 
 ## Interface
 
-Navigation is handled by the `menu` namespace, which holds a single `Hospital` instance and one function per area of the system:
+Navigation is handled by the `menu` namespace, which holds a single `Hospital` instance.
 
-- Main menu
-- Patients
-- Doctors
-- Consultations
-- Appointments
-- Treatments
-- Prescriptions
-- Exams
-- Hospitalisation
+Two areas are implemented and usable: **Patients** and **Doctors**, each with create, list, search, update and delete. The remaining areas (consultations, appointments, treatments, prescriptions, exams, hospitalisation) exist in the domain model but have no menu behind them, and the main menu marks them as such.
 
 ## Build
 
@@ -77,6 +69,7 @@ docs/          design documents
 
 This is an academic project, and some areas are unfinished:
 
+- Only the Patient and Doctor menus are implemented. The other six areas are modelled but not driveable from the interface.
 - Persistence is partial. Data lives in memory for the duration of a session rather than in a database or file store.
 - There is no test suite.
 - Input validation at the menu layer is minimal.

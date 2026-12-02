@@ -133,8 +133,6 @@ void Hospitalisation::ProlongHospitalisationDuration(int daysToAdd)
 }
 
 
-
-
 void Hospitalisation::DisplayHospitalisation() const
 {
     std::cout << "Id hospitalisation: " << _hospitalisationId << std::endl;

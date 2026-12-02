@@ -16,7 +16,7 @@ class Exam
     //constructor and destructor
     //default constructor
     Exam() = default;
-    //constructor with parameters which are the patient, doctor,exam type)
+    //constructor with parameters which are the patient, doctor and exam type
     Exam(std::shared_ptr<Patient> patient, std::shared_ptr<Doctor> doctor, std::string examType, Date& examDate, double cost);
     //destructor
     virtual ~Exam() = default;	

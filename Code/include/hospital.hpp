@@ -18,8 +18,6 @@
 #include "billing.hpp"
 
 
-
-
 class Hospital
 {
 public:
@@ -47,7 +45,6 @@ void AddToDoctorSchedule(std::shared_ptr<Doctor> doctor, std::shared_ptr<Appoint
 void AddHospitalisation(std::shared_ptr<Hospitalisation> hospitalisation); //add an hospitalisation
 void DeleteHospitalisation(std::string& hospitalisationId);
 void AddBill(std::shared_ptr<Billing> bill);
-//void DeleteFromDoctorSchedule(std::shared_ptr<Doctor> doctor, std::shared_ptr<Appointment> appointment); //delete an appointment in the vector of appointment of the doctor
 void AddTreatment(std::shared_ptr<Treatment> treatment,std::shared_ptr<Patient> patient); //add a treatment in the vector of treatment
 void DeleteTreatment(std::string treatmentId); //delete a treatment in the vector of treatment
 void AddXrayExam(std::shared_ptr<XrayExam> xray, std::shared_ptr<Patient> patient); //add a xray exam in the vector of xray exam
@@ -138,7 +135,6 @@ std::vector<std::shared_ptr<Treatment>> _treatmentList;
 std::vector<std::shared_ptr<BiologicalExam>> _biologicalExamList;
 std::vector<std::shared_ptr<XrayExam>> _xrayExamList;
 std::vector <std::shared_ptr<Hospitalisation>> _hospitalisationList;
-//std::vector<std::shared_ptr<Billing>> _billingList;
 std::map<std::string, Billing> _billingMap; 
 };
 

@@ -93,4 +93,3 @@ void Exam::setResult(std::string result)
 }
 
 
-

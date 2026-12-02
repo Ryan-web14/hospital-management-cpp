@@ -90,13 +90,6 @@ std::vector<std::shared_ptr<Consultation>> getConsultationList() const;
 std::vector<std::shared_ptr<Prescription>> getPrescriptionList() const;
 std::vector<std::shared_ptr<DoctorAppointment>> getDoctorAppointmentList() const;
 std::vector<std::shared_ptr<Treatment>> getTreatmentList() const;
-//implémentation à réaliser 
-//setter
-// void setAllergies(std::vector<std::string> allergies);
-// void setChronicDiseases(std::vector<std::string> chronicDiseases);
-// void setChronicMedications(std::vector<std::string> chronicMedications);
-
-
 
 
 private:
@@ -105,7 +98,6 @@ std::string _medicalRecordId; //unique
 std::vector<std::string> _allergies;
 std::vector<std::string> _chronicDiseases;
 std::vector<std::string> _chronicMedications;
-//std::vector<std::string> medicalHistory;
 std::vector<std::shared_ptr<Appointment>> _appointmentList; //all the appointment of the patient
 std::vector<std::shared_ptr<Consultation>> _consultationList; //all the consultation of the patient
 std::vector<std::shared_ptr<Prescription>> _prescriptionList; //all the prescription of the patient

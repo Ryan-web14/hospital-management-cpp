@@ -55,26 +55,6 @@ bool Date::operator==(const Date& date) const
    return false;
 }
 
-// bool Date::operator<(const Date& date ) const
-// {
-//  int result = CompareDates(date);
-//  if(result == -1)
-//  {
-//    return true;
-//  }
-//  else if(result == 1)
-//  {
-//    return false;
-//  }
-//  else if(theTime < date.getTime())
-//  {
-//    return true;
-//  }
-//  else 
-//    return false;
-// }
-
-//More efficient and maintainable version of the above
 bool Date::operator<(const Date& otherDate) const 
 {
  if (_year < otherDate.getYear())
@@ -98,26 +78,6 @@ bool Date::operator<(const Date& otherDate) const
  return theTime < otherDate.getTime();
 }
 
-// bool Date::operator>(const Date& date) const
-// {
-//  int result = CompareDates(date);
-//  if(result == 1)
-//  {
-//    return true;
-//  }
-//  else if(result == -1)
-//  {
-//    return false;
-//  }
-//  else if(theTime > date.getTime())
-//  {
-//    return true;
-//  }
-//  else 
-//    return false;
-// }
-
-//More efficient and maintainable version of the above
 bool Date::operator>(const Date& otherDate) const 
 {
     if (_year > otherDate.getYear())

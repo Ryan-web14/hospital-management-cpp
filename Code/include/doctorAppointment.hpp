@@ -29,5 +29,4 @@ std::shared_ptr<Doctor> _doctor;
 };
 
 
-
 #endif 

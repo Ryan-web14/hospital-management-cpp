@@ -41,8 +41,6 @@ void DisplayConsultationWithDiagnosisAndSymptomsAndNotesAndCost() const;
 ////void DisplayConsultationWithDiagnosisAndSymptomsAndNotesAndCostAndDoctorAppointment() const;
 
 
-
-
 //getters and setters
 //getter
 std::string getConsultationId() const;
@@ -79,6 +77,5 @@ std::vector<std::string>_symptoms; //vector of strings containing the symptoms o
 std::shared_ptr<DoctorAppointment> _followUps; 
 double _cost; //double containing the cost of the consultation
 bool _isPaid; //boolean to know if the consultation is paid or not
-//static std::map<std::string, int> _symptomFrequency;
 };
 

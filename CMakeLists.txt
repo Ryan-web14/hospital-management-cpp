@@ -18,5 +18,5 @@ target_include_directories(hospital PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/Code/in
 if(MSVC)
     target_compile_options(hospital PRIVATE /W4)
 else()
-    target_compile_options(hospital PRIVATE -Wall -Wextra)
+    target_compile_options(hospital PRIVATE -Wall -Wextra -Wshadow)
 endif()

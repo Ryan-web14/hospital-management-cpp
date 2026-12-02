@@ -75,6 +75,5 @@ std::vector<std::shared_ptr<Treatment>> _treatments;
 std::vector<std::shared_ptr<Prescription>> _prescriptions;
 std::vector<std::shared_ptr<BiologicalExam>> _biologicalExams;
 std::vector<std::shared_ptr<XrayExam>> _xrayExams;
-//std::vector<Surgery> surgeries;
 EmergencyContact _contact;
 };

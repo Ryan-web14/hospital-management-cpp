@@ -58,7 +58,6 @@ Birth _birthday;
 std::string _address;
 std::string _phone_number;
 static NumberGenerator _numberGenerator;
-//std::vector<Billing> billing;
 
 };
 

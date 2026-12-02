@@ -23,16 +23,15 @@ std::cout <<"HOPITAL GENERAL DE NGOYO" << "\n";
 std::cout << std::string(40, '-') << "\n";
 std::cout << std::left << std::setw(5) << "1." << "Patient\n";
 std::cout << std::left << std::setw(5) << "2." << "Doctor\n";
-std::cout << std::left << std::setw(5) << "3." << "Consultation\n";
-std::cout << std::left << std::setw(5) << "4." << "Appointment\n";
-std::cout << std::left << std::setw(5) << "5." << "Treatment\n";
-std::cout << std::left << std::setw(5) << "6." << "Prescription\n";
-std::cout << std::left << std::setw(5) << "7." << "Exam\n";
-std::cout << std::left << std::setw(5) << "8." << "Hospitalisation\n";
+std::cout << std::left << std::setw(5) << "3." << "Consultation (not implemented)\n";
+std::cout << std::left << std::setw(5) << "4." << "Appointment (not implemented)\n";
+std::cout << std::left << std::setw(5) << "5." << "Treatment (not implemented)\n";
+std::cout << std::left << std::setw(5) << "6." << "Prescription (not implemented)\n";
+std::cout << std::left << std::setw(5) << "7." << "Exam (not implemented)\n";
+std::cout << std::left << std::setw(5) << "8." << "Hospitalisation (not implemented)\n";
 std::cout << std::left << std::setw(5) << "9." << "Exit\n";
 std::cout << std::string(40, '=') << "\n";
 std::cout << "Enter your choice: ";
-int choice;
 std::cin >> choice;
 std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n'); // Ignore the newline character
 
@@ -41,31 +40,21 @@ std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n'); // Ignore th
         {
             case 1:
                 PatientMenu();
-          
-             case 2:
-                 DoctorMenu();
                 break;
-            // case 3:
-            //     ConsultationMenu();
-            //     break;
-            // case 4:
-            //     AppointmentMenu();
-            //     break;
-            // case 5:
-            //     TreatmentMenu();
-            //     break;
-            // case 6:
-            //     PrescriptionMenu();
-            //     break;
-            // case 7:
-            //     ExamMenu();
-            //     break;
-            // case 8:
-            //     HospitalisationMenu();
-            //     break;
-            // case 9:
-            //     std::cout << "Thank you for using our application" << std::endl;
-            //     break;
+            case 2:
+                DoctorMenu();
+                break;
+            case 3:
+            case 4:
+            case 5:
+            case 6:
+            case 7:
+            case 8:
+                std::cout << "Not implemented yet" << std::endl;
+                break;
+            case 9:
+                std::cout << "Thank you for using our application" << std::endl;
+                break;
             default:
                 std::cout << "Invalid choice" << std::endl;
                 break;
@@ -574,7 +563,6 @@ else
 }
 
 
-
 void  DoctorMenu()
 {
 
@@ -816,7 +804,6 @@ do
                                     std::cout << "Erreur: Vous devez entrer un entier pour l'année. Veuillez réessayer.\n";
                                     continue;
                                 }
-                               // doctorPtr->setBirthday(newBirth);
                                 std::cout << "Modification réussie" << std::endl;
                                 isValidDate = true;
                             }

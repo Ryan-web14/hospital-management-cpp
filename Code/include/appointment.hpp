@@ -53,7 +53,6 @@ std::string _appointmentReason;
 Patient _patient; //patient_info
 std::string _reason;
 Date _date;
-//Times _timeslot;
 static NumberGenerator _numberGenerator;
 
 };

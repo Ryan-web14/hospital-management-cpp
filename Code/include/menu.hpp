@@ -8,10 +8,4 @@ namespace menu
     void DisplayMainMenu();
     void PatientMenu();
     void DoctorMenu();
-    void ConsultationMenu();
-    void AppointmentMenu();
-    void TreatmentMenu();
-    void PrescriptionMenu();
-    void ExamMenu();
-    void HospitalisationMenu();
 };

@@ -33,7 +33,6 @@ bool Consultation::DeleteSymptom(std::string symptom)
     if (it != std::end(_symptoms))
     {
         _symptoms.erase(it);
-        //_symptomFrequency[symptom]--;
         return true; //return true if the symptom has been deleted
     }
     return false; //return false if the symptom has not been deleted
@@ -116,7 +115,6 @@ void Consultation::DisplayConsultationWithDiagnosisAndSymptoms() const
 
     std::cout << "\033[1;36m" << separator << "\033[0m\n\n";
 }
-
 
 
 void Consultation::DisplayConsultationWithDiagnosisAndSymptomsAndNotes() const
@@ -213,7 +211,6 @@ double Consultation::getCost() const
 }
 
 
-
 //setter
 void Consultation::setDiagnosis(std::string diagnosis)
 {
@@ -231,20 +228,6 @@ void Consultation::setDiagnosis(std::string diagnosis)
     }
     _diagnosis = diagnosis;
 }
-//Chercher comment modifier un string particulier dans un tableau 
-// void Consultation::setSymptoms(std::vector<std::string> symptoms)
-// {
-//     if(symptoms.empty())
-//     {
-//         throw std::invalid_argument("Symptoms cannot be empty");
-//     }
-//     _symptoms = symptoms;
-// }
-
-// void Consultation::setNotes(std::vector<std::string> notes)
-// {
-    
-// }
 
 void Consultation::setPatient(std::shared_ptr<Patient> patient)
 {
