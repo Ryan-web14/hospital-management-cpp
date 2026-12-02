@@ -64,5 +64,4 @@ Birth _birthday;
 std::string _doctorNumber;
 static NumberGenerator _numberGenerator;
 Specialty _speciality;
-static std::string NumberGenerator(int min, int max); //generate a new number
 };

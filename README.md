@@ -2,7 +2,9 @@
 
 A console-based hospital management system written in C++17, built around an object model of 21 classes covering patients, doctors, appointments, consultations, prescriptions, exams, hospitalisation and billing.
 
-The project was designed UML-first: class and use-case diagrams were produced before implementation, and the code follows them. Those diagrams are included in the repository.
+The project was designed UML-first: class and use-case diagrams were produced before implementation, and the code follows them.
+
+![Class diagram](docs/diagramme-classes.png)
 
 ## Domain model
 
@@ -46,14 +48,19 @@ Navigation is handled by the `menu` namespace, which holds a single `Hospital` i
 
 ## Build
 
-No build system is included. Compile the sources directly:
+```bash
+cmake -S . -B build
+cmake --build build
+./build/hospital
+```
+
+Requires CMake 3.16 and a C++17 compiler. No external dependencies.
+
+Without CMake, compile the sources directly:
 
 ```bash
 g++ -std=c++17 -I Code/include Code/src/*.cpp -o hospital
-./hospital
 ```
-
-Requires a C++17 compiler. No external dependencies.
 
 ## Project layout
 
@@ -61,9 +68,10 @@ Requires a C++17 compiler. No external dependencies.
 Code/
   include/     class declarations (.hpp)
   src/         implementations (.cpp), entry point in main.cpp
+docs/          design documents
 ```
 
-Design documents at the repository root: class diagrams (`class.drawio`, `class.png`, `class16.svg`), use-case diagrams (`use_case.drawio.svg`, `useCaseV1.svg`), the system specification PDF, and a log of problems encountered during implementation.
+`docs/` holds the implemented class diagram and its drawio source, the earlier conceptual data model, the use-case diagram, and a note on the service acronyms used in it.
 
 ## State of the project
 
@@ -71,8 +79,8 @@ This is an academic project, and some areas are unfinished:
 
 - Persistence is partial. Data lives in memory for the duration of a session rather than in a database or file store.
 - There is no test suite.
-- The build is manual, with no CMake or Makefile.
 - Input validation at the menu layer is minimal.
+- `Consultation::setFollowUps` ignores its argument and does nothing.
 
 ## What the project covers
 
@@ -84,4 +92,4 @@ This is an academic project, and some areas are unfinished:
 
 ## License
 
-MIT****
+MIT. See `LICENSE`.

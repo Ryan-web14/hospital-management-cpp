@@ -1,0 +1,16 @@
+# Artefacts de compilation
+build/
+*.o
+*.obj
+*.exe
+*.out
+a.out
+
+# Configuration d'editeur
+.vscode/
+.idea/
+*.swp
+
+# Systeme
+.DS_Store
+Thumbs.db

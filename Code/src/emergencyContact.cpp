@@ -1,5 +1,5 @@
 
-#include "EmergencyContact.hpp"
+#include "emergencyContact.hpp"
 
 EmergencyContact::EmergencyContact(const std::string &name, const std::string &relationship, const std::string &phoneNumber)
     : _name(name), _relationship(relationship), _phoneNumber(phoneNumber)

@@ -196,6 +196,6 @@ bool Doctor::operator ==(std::shared_ptr<Doctor> other) const
 
 void Doctor::setBirthday(Birth birthday)
 {
-    _birthday = birthday
+    _birthday = birthday;
 }
 

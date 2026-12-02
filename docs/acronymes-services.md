@@ -1,0 +1,23 @@
+# Acronymes des services hospitaliers
+
+Sigles employes dans le diagramme de cas d utilisation.
+
+## DGM
+
+- Service du mouvement des malades et espaces humanisés
+- Service de la facturation
+- Service de la statistique, des études et de la planification
+
+## DARH
+
+- Service du personnel
+- Service de la formation et de l’évaluation des performances
+- Service de la solde
+- Service administratif et juridique
+- Service social
+
+## DEF
+
+- Service économique
+- Service du budget
+- Service de la comptabilité
